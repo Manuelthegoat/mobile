@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="supported-color-schemes" content="light dark">
+<title>Your Fitcheck code</title>
+<style>
+  @media (prefers-color-scheme: dark) {
+    .page { background: #0b0b0e !important; }
+    .card { background: #19191e !important; }
+    .ink { color: #f7f6fa !important; }
+    .dim { color: #a7a4b0 !important; }
+  }
+</style>
+</head>
+<body class="page" style="margin:0;padding:0;background:#f4f3f6;">
+<div style="display:none;max-height:0;overflow:hidden;">Enter it in the app to finish joining.</div>
+<table role="presentation" class="page" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f4f3f6;">
+<tr><td align="center" style="padding:32px 12px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:440px;">
+    <tr><td class="ink" style="padding:0 12px 20px;font-size:22px;line-height:26px;font-weight:800;letter-spacing:-0.6px;color:#0e0e11;">Fit<span style="color:#ff5c28;">|</span>check</td></tr>
+    <tr><td bgcolor="#ff5c28" style="background:#ff5c28;border-radius:32px;padding:40px 20px 36px;text-align:center;">
+      <p style="margin:0 0 18px;font-size:16px;line-height:22px;font-weight:600;color:#0e0e11;">Your code</p>
+      <table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0" style="margin:0 auto;"><tr>
+        <td bgcolor="#0e0e11" style="background:#0e0e11;border-radius:26px;padding:20px 18px 20px 22px;font-size:36px;line-height:42px;font-weight:800;letter-spacing:4px;color:#ffffff;white-space:nowrap;">{{ .Token }}</td>
+      </tr></table>
+    </td></tr>
+    <tr><td height="8" style="height:8px;line-height:8px;font-size:8px;">&nbsp;</td></tr>
+    <tr><td class="card" bgcolor="#ffffff" style="background:#ffffff;border-radius:32px;padding:30px 26px 28px;">
+      <h1 class="ink" style="margin:0 0 10px;font-size:28px;line-height:33px;font-weight:800;letter-spacing:-0.8px;color:#0e0e11;">You’re almost in.</h1>
+      <p class="ink" style="margin:0 0 14px;font-size:17px;line-height:25px;color:#0e0e11;">Enter this code in the app to confirm your email. Then post your first fit.</p>
+      <p class="dim" style="margin:0;font-size:15px;line-height:22px;color:#625f6b;">It works once and expires soon. If it runs out, tap “Send a new code” in the app.</p>
+    </td></tr>
+    <tr><td class="dim" style="padding:22px 14px 0;font-size:14px;line-height:21px;color:#625f6b;">Didn’t sign up for Fitcheck? You can ignore this email. Never share this code. Fitcheck will never ask you for it.</td></tr>
+  </table>
+</td></tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,11 @@
+export type Person = { id: string; username: string; name: string; avatar: string | null; sample: boolean; verified?: boolean };
+export type Me = Person & { bio: string; style: string[]; unseen: number; role?: Role | null; suspended?: string | null };
+export type Role = 'owner' | 'editor' | 'scout';
+export type Occasion = { id: number; title: string; city: string; venue: string; organiser: string; about: string; adults: boolean; starts: string; status: 'draft' | 'listed' | 'voting' | 'done'; ends: string | null; awards: string[]; over: boolean; cover: string | null; looks: number; votes: number; going: number; imGoing: boolean; stamped: boolean; doorOpen: boolean; canVote: boolean; voted: number };
+export type Look = { id: number; event: number; image: string; palette: string[]; note: string; awards: string[]; wearer: Person | null; credit: Person | null; pick: string | null; honours: { award: string; votes: number | null }[] };
+export type Collection = { id: number; name: string; open: boolean; mine: boolean; user: Person; count: number; covers: Fit[]; has?: boolean };
+export type Piece = { name: string; brand: string; price: number | null; source: 'new' | 'thrifted' | 'handmade' | 'handed'; url: string | null };
+export type Sketch = Record<string, any>;
+export type Fit = { id: number; user: Person; caption: string; images: string[]; sketch: Sketch | null; palette: string[]; tags: string[]; pieces: Piece[]; brief: number | null; currency: string; created: string; mine: boolean; props: number; comments: number; propped: boolean; saved: boolean };
+export type Side = 'red' | 'blue';
+export type Battle = { id: number; status: 'open' | 'pending' | 'live' | 'done' | 'declined' | 'expired'; theme: string; created: string; ends: string | null; winner: Side | 'draw' | null; mine: Side | null; red: Fit; blue: Fit | null; target: Person | null; total: number; split: Record<Side, number> | null; vote: Side | null; reason: string | null; talk: string | null; canVote: boolean; forMe?: boolean };
